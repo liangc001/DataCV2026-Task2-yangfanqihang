@@ -1,0 +1,26 @@
+﻿# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local workflow
+.helloagents/
+.claude/
+.vscode/
+
+# Evaluation outputs and logs
+outputs/
+output/
+*.log
+
+# Data packages and local datasets
+*.zip
+test_data/
+test/
+
+# Paper build artifacts
+task2_paper/*.log
+

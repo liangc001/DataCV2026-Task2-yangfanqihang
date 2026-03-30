@@ -1,0 +1,10 @@
+{
+  "api_key": "",
+  "api_key_env": "VLM_API_KEY",
+  "model": "gpt-5.2",
+  "base_url": "https://api.xbai.top/v1",
+  "timeout_s": 120,
+  "retries": 1,
+  "max_tokens": 2048,
+  "verbose": false
+}
